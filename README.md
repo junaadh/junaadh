@@ -7,7 +7,7 @@
 * This Github contains projects I work on
 * I love finding out how things work under the hood
 
- **You can view more info about @ _[my portfolio](https://junaadh.tech)_**
+ **You can view more info about @ _[my portfolio](https://junaadh.dev)_**
 
 <picture>
   <source
