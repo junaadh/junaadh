@@ -1,15 +1,28 @@
-## Hi there 👋
-### Welcome to my GitHub! 🧑🏽‍💻
+<h1 align="center">Hi 👋, I'm Junaadh</h1>
 
-* I'm a software developer from Addu City
-* Currently based in Malaysia
-* I'm wrapping my final year of CompSci at Taylor's Uni
-* This Github contains projects I work on
-* I love finding out how things work under the hood
+<p align="center">
+Systems Engineer • Compilers • DevOps
+</p>
 
- **You can view more info about @ _[my portfolio](https://junaadh.dev)_**
+---
 
-<picture>
+- Building compilers, runtimes, and low-level systems  
+- Focused on type systems, IR design, and execution models  
+- Rust • Infrastructure • Backend systems  
+- Currently building a custom language + compiler pipeline  
+
+> I build things from scratch — not just use them.
+
+---
+
+## Core Interests
+
+Compilers • Virtual Machines • Databases • Distributed Systems • DevTooling
+
+---
+
+<p align="center">
+ <picture>
   <source
     srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=junaadh&layout=donut-vertical&theme=dark&langs_count=8"
     media="(prefers-color-scheme: dark)"
@@ -20,18 +33,4 @@
   />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=junaadh&layout=donut-vertical&langs_count=8" />
 </picture>
-
-<!--
-**junaadh/junaadh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</p>
