@@ -24,13 +24,13 @@ Compilers • Virtual Machines • Databases • Distributed Systems • DevTool
 <p align="center">
  <picture>
   <source
-    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=junaadh&layout=donut-vertical&theme=dark&langs_count=8"
+    srcset="https://junaadh.dev/gh/stats.svg?theme=dark"
     media="(prefers-color-scheme: dark)"
   />
   <source
-    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=junaadh&layout=donut-vertical&langs_count=8"
+    srcset="https://junaadh.dev/gh/stats.svg?theme=light"
     media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
   />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=junaadh&layout=donut-vertical&langs_count=8" />
+  <img src="https://junaadh.dev/gh/stats.svg" />
 </picture>
 </p>
