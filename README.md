@@ -1,34 +1,27 @@
-<h1 align="center">Hi 👋, I'm Junaadh</h1>
-
 <p align="center">
-Systems Engineer • Compilers • DevOps
+ <picture>
+  <source
+    srcset="https://junaadh.com/api/card/junaadh.svg?preset=terminal&theme=dark"
+    media="(prefers-color-scheme: dark)"
+  />
+  <source
+    srcset="https://junaadh.com/api/card/junaadh.svg?preset=terminal&theme=light"
+    media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
+  />
+  <img src="https://junaadh.dev/gh/stats.svg" />
+</picture>
 </p>
-
----
-
-- Building compilers, runtimes, and low-level systems  
-- Focused on type systems, IR design, and execution models  
-- Rust • Infrastructure • Backend systems  
-- Currently building a custom language + compiler pipeline  
-
-> I build things from scratch — not just use them.
-
----
-
-## Core Interests
-
-Compilers • Virtual Machines • Databases • Distributed Systems • DevTooling
 
 ---
 
 <p align="center">
  <picture>
   <source
-    srcset="https://junaadh.dev/gh/stats.svg?theme=dark"
+    srcset="https://junaadh.com/api/card/junaadh.svg?preset=synthwave&theme=dark"
     media="(prefers-color-scheme: dark)"
   />
   <source
-    srcset="https://junaadh.dev/gh/stats.svg?theme=light"
+    srcset="https://junaadh.com/api/card/junaadh.svg?preset=synthwave&theme=light"
     media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
   />
   <img src="https://junaadh.dev/gh/stats.svg" />
